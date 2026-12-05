@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="848" height="868" viewBox="0 0 848 868">
+<svg xmlns="http://www.w3.org/2000/svg" width="612" height="868" viewBox="0 0 612 868">
 <style>
 .mono{font-family:Menlo,Consolas,"Courier New",monospace;font-size:11px}
 @keyframes shake{0%,92%,100%{transform:translate(0,0)}93%{transform:translate(-2px,0)}94%{transform:translate(2px,1px)}95%{transform:translate(-1px,-1px)}96%{transform:translate(2px,0)}97%{transform:translate(-2px,1px)}98%{transform:translate(0,0)}}
@@ -16,10 +16,10 @@
 </style>
 <defs><linearGradient id="sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3fb950" stop-opacity="0"/><stop offset=".5" stop-color="#7ee787" stop-opacity=".9"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/></linearGradient>
 <clipPath id="artclip"><rect x="22" y="44" width="562.4" height="784"/></clipPath></defs>
-<rect x="0.5" y="0.5" width="847" height="867" rx="12" fill="#070b08"/>
-<rect class="frame" x="1" y="1" width="846" height="866" rx="12" fill="none" stroke="#3fb950" stroke-width="1.5"/>
+<rect x="0.5" y="0.5" width="611" height="867" rx="12" fill="#070b08"/>
+<rect class="frame" x="1" y="1" width="610" height="866" rx="12" fill="none" stroke="#3fb950" stroke-width="1.5"/>
 <circle cx="22" cy="22" r="6" fill="#1a7f37"/><circle cx="40" cy="22" r="6" fill="#238636"/><circle cx="58" cy="22" r="6" fill="#3fb950"/>
-<text x="424.0" y="27" text-anchor="middle" class="mono" fill="#1a7f37">vishwa@vit-vellore — profile.card</text>
+<text x="306.0" y="27" text-anchor="middle" class="mono" fill="#1a7f37">vishwa@vit-vellore — profile.card</text>
 <g clip-path="url(#artclip)"><g class="art">
 <text x="26" y="72" xml:space="preserve" class="mono" style="animation-delay:-1.17s"><tspan fill="#359f45">~-~~~~</tspan><tspan fill="#2b853a">-</tspan><tspan fill="#359f45">~~~~~~~</tspan><tspan fill="#3fb950">~</tspan><tspan fill="#359f45">~~</tspan><tspan fill="#3fb950">~~</tspan><tspan fill="#359f45">~~</tspan><tspan fill="#3fb950">~~~</tspan><tspan fill="#359f45">~~</tspan><tspan fill="#3fb950">===</tspan><tspan fill="#359f45">~</tspan><tspan fill="#3fb950">~</tspan><tspan fill="#359f45">~~~~</tspan><tspan fill="#3fb950">=~~</tspan><tspan fill="#359f45">~~~~~</tspan><tspan fill="#2b853a">-</tspan><tspan fill="#359f45">~</tspan><tspan fill="#3fb950">~</tspan><tspan fill="#359f45">~~-~~~-</tspan><tspan fill="#2b853a">-</tspan><tspan fill="#359f45">~~~~</tspan><tspan fill="#2b853a">:-</tspan><tspan fill="#359f45">--~</tspan><tspan fill="#2b853a">-</tspan><tspan fill="#359f45">-~~~~</tspan><tspan fill="#76d584">#</tspan><tspan fill="#91e39e">%</tspan><tspan fill="#adf1b8">%@@</tspan><tspan fill="#c8ffd2">@@</tspan><tspan fill="#91e39e">%%</tspan><tspan fill="#adf1b8">%@</tspan><tspan fill="#c8ffd2">@@@@</tspan></text>
 <text x="26" y="86" xml:space="preserve" class="mono" style="animation-delay:-0.54s"><tspan fill="#359f45">~--~~~</tspan><tspan fill="#2b853a">-</tspan><tspan fill="#359f45">~~~--~~~~~~</tspan><tspan fill="#3fb950">==</tspan><tspan fill="#359f45">~</tspan><tspan fill="#3fb950">===</tspan><tspan fill="#359f45">~</tspan><tspan fill="#3fb950">====</tspan><tspan fill="#359f45">~</tspan><tspan fill="#3fb950">===</tspan><tspan fill="#359f45">~~</tspan><tspan fill="#3fb950">===</tspan><tspan fill="#359f45">~~~</tspan><tspan fill="#3fb950">~</tspan><tspan fill="#359f45">~-~~~--~~~-</tspan><tspan fill="#2b853a">-</tspan><tspan fill="#359f45">~~~~</tspan><tspan fill="#2b853a">:</tspan><tspan fill="#359f45">-~~~--~~~</tspan><tspan fill="#3fb950">~</tspan><tspan fill="#91e39e">%%</tspan><tspan fill="#adf1b8">%@</tspan><tspan fill="#c8ffd2">@@</tspan><tspan fill="#91e39e">%%</tspan><tspan fill="#adf1b8">%%@</tspan><tspan fill="#c8ffd2">@@@@</tspan></text>
