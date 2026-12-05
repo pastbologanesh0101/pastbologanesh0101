@@ -79,14 +79,4 @@
 </g>
 <rect class="scan" x="26" y="58" width="554.4" height="26" fill="url(#sc)"/>
 </g>
-<text x="620.4" y="72" xml:space="preserve" class="mono line" style="animation-delay:0.25s"><tspan fill="#3fb950">▸ Live projects</tspan></text>
-<text x="620.4" y="100" xml:space="preserve" class="mono line" style="animation-delay:0.43s"><tspan fill="#e6ffec">  small-lang-compiler</tspan></text>
-<text x="620.4" y="114" xml:space="preserve" class="mono line" style="animation-delay:0.52s"><tspan fill="#e6ffec">  vm-simulator</tspan></text>
-<text x="620.4" y="128" xml:space="preserve" class="mono line" style="animation-delay:0.61s"><tspan fill="#e6ffec">  packet-analyzer</tspan></text>
-<text x="620.4" y="142" xml:space="preserve" class="mono line" style="animation-delay:0.7s"><tspan fill="#e6ffec">  cdn-cache-sim</tspan></text>
-<text x="620.4" y="156" xml:space="preserve" class="mono line" style="animation-delay:0.79s"><tspan fill="#e6ffec">  regex-engine</tspan></text>
-<text x="620.4" y="170" xml:space="preserve" class="mono line" style="animation-delay:0.88s"><tspan fill="#e6ffec">  project-breakout</tspan></text>
-<text x="620.4" y="184" xml:space="preserve" class="mono line" style="animation-delay:0.97s"><tspan fill="#e6ffec">  habitmind</tspan></text>
-<text x="620.4" y="198" xml:space="preserve" class="mono line" style="animation-delay:1.06s"><tspan fill="#e6ffec">  streakforge</tspan></text>
-<text x="620.4" y="212" xml:space="preserve" class="mono line" style="animation-delay:1.15s"><tspan fill="#e6ffec">  term2048</tspan></text>
 </svg>
