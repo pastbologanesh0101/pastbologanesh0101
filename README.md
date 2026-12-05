@@ -1,6 +1,10 @@
 <h1 align="center">Hello , Vishwa here 😃</h1>
 <p align="center"><b>B.Tech CSE @ VIT Vellore</b> · I learn by building things from scratch — databases, compilers, networks, and the web apps on top.</p>
 
+<p align="center">
+  <img src="assets/profile-card.svg" alt="Vishwa profile card" width="900">
+</p>
+
 
 ---
 
