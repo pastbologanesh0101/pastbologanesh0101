@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="868" viewBox="0 0 1040 868">
+<svg xmlns="http://www.w3.org/2000/svg" width="848" height="868" viewBox="0 0 848 868">
 <style>
 .mono{font-family:Menlo,Consolas,"Courier New",monospace;font-size:11px}
 @keyframes shake{0%,92%,100%{transform:translate(0,0)}93%{transform:translate(-2px,0)}94%{transform:translate(2px,1px)}95%{transform:translate(-1px,-1px)}96%{transform:translate(2px,0)}97%{transform:translate(-2px,1px)}98%{transform:translate(0,0)}}
@@ -16,10 +16,10 @@
 </style>
 <defs><linearGradient id="sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3fb950" stop-opacity="0"/><stop offset=".5" stop-color="#7ee787" stop-opacity=".9"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/></linearGradient>
 <clipPath id="artclip"><rect x="22" y="44" width="562.4" height="784"/></clipPath></defs>
-<rect x="0.5" y="0.5" width="1039" height="867" rx="12" fill="#070b08"/>
-<rect class="frame" x="1" y="1" width="1038" height="866" rx="12" fill="none" stroke="#3fb950" stroke-width="1.5"/>
+<rect x="0.5" y="0.5" width="847" height="867" rx="12" fill="#070b08"/>
+<rect class="frame" x="1" y="1" width="846" height="866" rx="12" fill="none" stroke="#3fb950" stroke-width="1.5"/>
 <circle cx="22" cy="22" r="6" fill="#1a7f37"/><circle cx="40" cy="22" r="6" fill="#238636"/><circle cx="58" cy="22" r="6" fill="#3fb950"/>
-<text x="520.0" y="27" text-anchor="middle" class="mono" fill="#1a7f37">vishwa@vit-vellore — profile.card</text>
+<text x="424.0" y="27" text-anchor="middle" class="mono" fill="#1a7f37">vishwa@vit-vellore — profile.card</text>
 <g clip-path="url(#artclip)"><g class="art">
 <text x="26" y="72" xml:space="preserve" class="mono" style="animation-delay:-1.17s"><tspan fill="#359f45">~-~~~~</tspan><tspan fill="#2b853a">-</tspan><tspan fill="#359f45">~~~~~~~</tspan><tspan fill="#3fb950">~</tspan><tspan fill="#359f45">~~</tspan><tspan fill="#3fb950">~~</tspan><tspan fill="#359f45">~~</tspan><tspan fill="#3fb950">~~~</tspan><tspan fill="#359f45">~~</tspan><tspan fill="#3fb950">===</tspan><tspan fill="#359f45">~</tspan><tspan fill="#3fb950">~</tspan><tspan fill="#359f45">~~~~</tspan><tspan fill="#3fb950">=~~</tspan><tspan fill="#359f45">~~~~~</tspan><tspan fill="#2b853a">-</tspan><tspan fill="#359f45">~</tspan><tspan fill="#3fb950">~</tspan><tspan fill="#359f45">~~-~~~-</tspan><tspan fill="#2b853a">-</tspan><tspan fill="#359f45">~~~~</tspan><tspan fill="#2b853a">:-</tspan><tspan fill="#359f45">--~</tspan><tspan fill="#2b853a">-</tspan><tspan fill="#359f45">-~~~~</tspan><tspan fill="#76d584">#</tspan><tspan fill="#91e39e">%</tspan><tspan fill="#adf1b8">%@@</tspan><tspan fill="#c8ffd2">@@</tspan><tspan fill="#91e39e">%%</tspan><tspan fill="#adf1b8">%@</tspan><tspan fill="#c8ffd2">@@@@</tspan></text>
 <text x="26" y="86" xml:space="preserve" class="mono" style="animation-delay:-0.54s"><tspan fill="#359f45">~--~~~</tspan><tspan fill="#2b853a">-</tspan><tspan fill="#359f45">~~~--~~~~~~</tspan><tspan fill="#3fb950">==</tspan><tspan fill="#359f45">~</tspan><tspan fill="#3fb950">===</tspan><tspan fill="#359f45">~</tspan><tspan fill="#3fb950">====</tspan><tspan fill="#359f45">~</tspan><tspan fill="#3fb950">===</tspan><tspan fill="#359f45">~~</tspan><tspan fill="#3fb950">===</tspan><tspan fill="#359f45">~~~</tspan><tspan fill="#3fb950">~</tspan><tspan fill="#359f45">~-~~~--~~~-</tspan><tspan fill="#2b853a">-</tspan><tspan fill="#359f45">~~~~</tspan><tspan fill="#2b853a">:</tspan><tspan fill="#359f45">-~~~--~~~</tspan><tspan fill="#3fb950">~</tspan><tspan fill="#91e39e">%%</tspan><tspan fill="#adf1b8">%@</tspan><tspan fill="#c8ffd2">@@</tspan><tspan fill="#91e39e">%%</tspan><tspan fill="#adf1b8">%%@</tspan><tspan fill="#c8ffd2">@@@@</tspan></text>
@@ -79,23 +79,14 @@
 </g>
 <rect class="scan" x="26" y="58" width="554.4" height="26" fill="url(#sc)"/>
 </g>
-<text x="614.4" y="72" xml:space="preserve" class="mono line" style="animation-delay:0.25s"><tspan fill="#7ee787">vishwa</tspan><tspan fill="#1a7f37">@</tspan><tspan fill="#3fb950">vit-vellore</tspan><tspan class="cur" fill="#7ee787"> ▍</tspan></text>
-<text x="614.4" y="86" xml:space="preserve" class="mono line" style="animation-delay:0.34s"><tspan fill="#1a7f37">──────────────────────────────────────────</tspan></text>
-<text x="614.4" y="100" xml:space="preserve" class="mono line" style="animation-delay:0.43s"><tspan fill="#7ee787">Education</tspan><tspan fill="#1a7f37"> ............. </tspan><tspan fill="#e6ffec">B.Tech CSE @ VIT Vellore</tspan></text>
-<text x="614.4" y="114" xml:space="preserve" class="mono line" style="animation-delay:0.52s"><tspan fill="#7ee787">Focus</tspan><tspan fill="#1a7f37"> ................. </tspan><tspan fill="#e6ffec">Systems · Networking · Databases · Web</tspan></text>
-<text x="614.4" y="128" xml:space="preserve" class="mono line" style="animation-delay:0.61s"><tspan fill="#7ee787">Based in</tspan><tspan fill="#1a7f37"> .............. </tspan><tspan fill="#e6ffec">Vellore, India</tspan></text>
-<text x="614.4" y="156" xml:space="preserve" class="mono line" style="animation-delay:0.79s"><tspan fill="#3fb950">▸ Languages.Programming</tspan></text>
-<text x="614.4" y="170" xml:space="preserve" class="mono line" style="animation-delay:0.88s"><tspan fill="#e6ffec">  Python, Java, C++, JavaScript, TypeScript, SQL</tspan></text>
-<text x="614.4" y="184" xml:space="preserve" class="mono line" style="animation-delay:0.97s"><tspan fill="#3fb950">▸ Languages.Frameworks</tspan></text>
-<text x="614.4" y="198" xml:space="preserve" class="mono line" style="animation-delay:1.06s"><tspan fill="#e6ffec">  React, Next.js, Node.js, Tailwind, Docker</tspan></text>
-<text x="614.4" y="212" xml:space="preserve" class="mono line" style="animation-delay:1.15s"><tspan fill="#3fb950">▸ Databases.Cloud</tspan></text>
-<text x="614.4" y="226" xml:space="preserve" class="mono line" style="animation-delay:1.24s"><tspan fill="#e6ffec">  PostgreSQL, MongoDB, Supabase, Vercel, Linux</tspan></text>
-<text x="614.4" y="254" xml:space="preserve" class="mono line" style="animation-delay:1.42s"><tspan fill="#3fb950">▸ Hobbies</tspan></text>
-<text x="614.4" y="268" xml:space="preserve" class="mono line" style="animation-delay:1.51s"><tspan fill="#e6ffec">  Building systems from scratch · Student tech initiatives</tspan></text>
-<text x="614.4" y="296" xml:space="preserve" class="mono line" style="animation-delay:1.69s"><tspan fill="#3fb950">▸ Contact</tspan></text>
-<text x="614.4" y="310" xml:space="preserve" class="mono line" style="animation-delay:1.78s"><tspan fill="#7ee787">GitHub</tspan><tspan fill="#1a7f37"> ................ </tspan><tspan fill="#e6ffec">pastbologanesh0101</tspan></text>
-<text x="614.4" y="324" xml:space="preserve" class="mono line" style="animation-delay:1.87s"><tspan fill="#7ee787">Live apps</tspan><tspan fill="#1a7f37"> ............. </tspan><tspan fill="#e6ffec">9 deployed on Vercel</tspan></text>
-<text x="614.4" y="352" xml:space="preserve" class="mono line" style="animation-delay:2.05s"><tspan fill="#3fb950">▸ GitHub Stats</tspan></text>
-<text x="614.4" y="366" xml:space="preserve" class="mono line" style="animation-delay:2.14s"><tspan fill="#7ee787">Repos</tspan><tspan fill="#1a7f37"> ................. </tspan><tspan fill="#e6ffec">15  |  Followers 2  |  Following 7</tspan></text>
-<text x="614.4" y="380" xml:space="preserve" class="mono line" style="animation-delay:2.23s"><tspan fill="#7ee787">Commits</tspan><tspan fill="#1a7f37"> ............... </tspan><tspan fill="#e6ffec">590</tspan></text>
+<text x="620.4" y="72" xml:space="preserve" class="mono line" style="animation-delay:0.25s"><tspan fill="#3fb950">▸ Live projects</tspan></text>
+<text x="620.4" y="100" xml:space="preserve" class="mono line" style="animation-delay:0.43s"><tspan fill="#e6ffec">  small-lang-compiler</tspan></text>
+<text x="620.4" y="114" xml:space="preserve" class="mono line" style="animation-delay:0.52s"><tspan fill="#e6ffec">  vm-simulator</tspan></text>
+<text x="620.4" y="128" xml:space="preserve" class="mono line" style="animation-delay:0.61s"><tspan fill="#e6ffec">  packet-analyzer</tspan></text>
+<text x="620.4" y="142" xml:space="preserve" class="mono line" style="animation-delay:0.7s"><tspan fill="#e6ffec">  cdn-cache-sim</tspan></text>
+<text x="620.4" y="156" xml:space="preserve" class="mono line" style="animation-delay:0.79s"><tspan fill="#e6ffec">  regex-engine</tspan></text>
+<text x="620.4" y="170" xml:space="preserve" class="mono line" style="animation-delay:0.88s"><tspan fill="#e6ffec">  project-breakout</tspan></text>
+<text x="620.4" y="184" xml:space="preserve" class="mono line" style="animation-delay:0.97s"><tspan fill="#e6ffec">  habitmind</tspan></text>
+<text x="620.4" y="198" xml:space="preserve" class="mono line" style="animation-delay:1.06s"><tspan fill="#e6ffec">  streakforge</tspan></text>
+<text x="620.4" y="212" xml:space="preserve" class="mono line" style="animation-delay:1.15s"><tspan fill="#e6ffec">  term2048</tspan></text>
 </svg>
