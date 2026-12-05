@@ -1,9 +1,40 @@
 <h1 align="center">Hello , Vishwa here 😃</h1>
 <p align="center"><b>B.Tech CSE @ VIT Vellore</b> · I learn by building things from scratch — databases, compilers, networks, and the web apps on top.</p>
 
-<p align="center">
-  <img src="assets/profile-card.svg" alt="Vishwa profile card" width="520">
+<table>
+<tr>
+<td valign="top" align="center" width="45%">
+  <img src="assets/profile-card.svg" alt="Vishwa profile card" width="420">
+</td>
+<td valign="top">
+
+<h3>🧰 Tech stack</h3>
+
+<p>
+    <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+    <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white" alt="Java">
+    <img src="https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white" alt="C++">
+    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
+    <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript">
+    <img src="https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white" alt="SQL">
+    <br>
+    <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" alt="React">
+    <img src="https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=white" alt="Next.js">
+    <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" alt="Node.js">
+    <img src="https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind">
+    <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL">
+    <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white" alt="MongoDB">
+    <img src="https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white" alt="Supabase">
+    <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
+    <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux">
+    <img src="https://img.shields.io/badge/Vercel-000?logo=vercel&logoColor=white" alt="Vercel">
 </p>
+
+</td>
+</tr>
+</table>
+
+
 
 
 ---
@@ -29,26 +60,6 @@
 - **Networking** — [transportlab](https://github.com/pastbologanesh0101/transportlab) (reliable transport over UDP) · [dns-resolver](https://github.com/pastbologanesh0101/dns-resolver) · [bittorrent-client](https://github.com/pastbologanesh0101/bittorrent-client) · [load-balancer](https://github.com/pastbologanesh0101/load-balancer) · [tiny-http-server](https://github.com/pastbologanesh0101/tiny-http-server)
 - **OS & low-level** — [tiny-docker](https://github.com/pastbologanesh0101/tiny-docker) (namespaces + cgroups) · [memory-allocator](https://github.com/pastbologanesh0101/memory-allocator) (C) · [mini-shell](https://github.com/pastbologanesh0101/mini-shell) · [virtual-filesystem](https://github.com/pastbologanesh0101/virtual-filesystem) · [mini-git](https://github.com/pastbologanesh0101/mini-git) (Git-byte-compatible)
 - **Security** — [rsa-from-scratch](https://github.com/pastbologanesh0101/rsa-from-scratch) · [aes-encryptor](https://github.com/pastbologanesh0101/aes-encryptor) · [totp-2fa](https://github.com/pastbologanesh0101/totp-2fa) · [oauth-provider](https://github.com/pastbologanesh0101/oauth-provider) · [jwt-vuln-playground](https://github.com/pastbologanesh0101/jwt-vuln-playground)
-
-### 🧰 Tech stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
-<br>
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000?logo=vercel&logoColor=white)
 
 ### 🌱 Right now
 
